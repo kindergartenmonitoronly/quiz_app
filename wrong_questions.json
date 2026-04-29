@@ -1,0 +1,19 @@
+[
+  {
+    "question_text": "日照境内绵延64千米的优质沙滩被誉为中国沿海仅存未被污染的黄金海岸。（判断题）",
+    "question_type": "判断题",
+    "correct_answer": "A",
+    "user_answer": "B",
+    "explanation": "日照海、山、古、林兼备。境内上百千米的海岸线上有64千米的优质沙滩，被有关专家誉为“中国沿海仅存未被污染的黄金海岸”。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "source_index": 0,
+    "wrong_count": 1,
+    "first_wrong_time": 1767382218.1564727,
+    "last_wrong_time": 1767382218.1564727,
+    "review_count": 0,
+    "mastered": false
+  }
+]
